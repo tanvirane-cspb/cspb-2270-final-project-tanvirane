@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/cspb-2270-final-project-tanvirane.dir/main.cpp.o -o cspb-2270-final-project-tanvirane 
