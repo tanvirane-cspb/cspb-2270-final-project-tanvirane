@@ -1,0 +1,35 @@
+#include "Graph.h"
+
+#include <iostream>
+#include <sstream>
+
+using namespace std;
+
+Graph::Graph(bool neg) {
+    isNegative = neg;
+}
+
+Graph::~Graph() {
+}
+
+vector<Node*> Graph::getNodes(){
+    return nodes;
+}
+
+vector<Edge*> Graph::getEdges() {
+    return edges;
+}
+
+void Graph::addNode(Node* n) {
+    nodes.push_back(n);
+}
+
+void Graph::addEdge(Edge* e) {
+    if((!isNegative && e->getWeight() > 0) || (isNegative)) {
+        edges.push_back(e);
+    }
+}
+
+bool Graph::hasNegativeEdges(){
+    return isNegative;
+}

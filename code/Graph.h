@@ -13,7 +13,7 @@ using namespace std;
 
 class Graph {
 public:
-    Graph();
+    Graph(bool neg);
     ~Graph();
     vector<Node*> getNodes();
     vector<Edge*> getEdges();
