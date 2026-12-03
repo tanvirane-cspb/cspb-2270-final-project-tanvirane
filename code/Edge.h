@@ -11,7 +11,7 @@ public:
     Edge(Node* n1, Node* n2);
     ~Edge();
     int getWeight();
-    void setWeight();
+    void setWeight(int w);
 private:
     Node* a;
     Node* b;
