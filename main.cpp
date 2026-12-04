@@ -3,6 +3,9 @@
 #include <vector>
 #include <algorithm>
 #include <functional>
+#include <cstdlib> 
+#include <ctime>
+#include <chrono>
 #include "./code/Graph.h"
 
 using namespace std;
@@ -29,6 +32,28 @@ Graph* createG1() {
     new_graph->addEdge(new Edge(a, d, 5));
     new_graph->addEdge(new Edge(b, d, 7));
     new_graph->addEdge(new Edge(c, d, 9));
+
+    return new_graph;
+}
+
+Graph* createRandomGraph(int numEdges, int numNodes, bool isNegative) {
+    Graph* new_graph(new Graph(isNegative));
+    //bounds for path lengths
+    int min = -50;
+    int max = 50;
+
+    for(int i = 0; i < numNodes; i++) {
+        new_graph->addNode(new Node(to_string(i)));
+    }
+
+    while(new_graph->getEdges().size() < numEdges) {
+        int random_node_1 = rand() % numNodes;
+        int random_node_2 = rand() % numNodes;
+        Node* n1 = new_graph->getNodes().at(random_node_1);
+        Node* n2 = new_graph->getNodes().at(random_node_2);
+        int random_weight = (rand() % (max - min + 1)) + min;
+        new_graph->addEdge(new Edge(n1, n2, random_weight));
+    }
 
     return new_graph;
 }
@@ -74,6 +99,7 @@ void dijkstra(Graph* g, Node* src) {
 }
 
 int main(int, char**){
+    srand(static_cast<unsigned int>(time(nullptr)));
     cout << "Hello, from cspb-2270-final-project-tanvirane!\n";
     Graph* g1 = createG1();
     Node* src = g1->getNodes().at(0);
@@ -81,4 +107,12 @@ int main(int, char**){
     dijkstra(g1, src);
 
     g1->printDistances();
+
+    Graph* g2 = createRandomGraph(12, 10, false);
+    Node* g2_src = g2->getNodes().at(0);
+    g2->printEdges();
+
+    dijkstra(g2, g2_src);
+
+    g2->printDistances();
 }

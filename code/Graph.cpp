@@ -30,6 +30,9 @@ void Graph::addEdge(Edge* e) {
     if((!isNegative && e->getWeight() > 0) || (isNegative)) {
         edges.push_back(e);
     }
+    else {
+        e->setWeight(e->getWeight()*-1);
+    }
 }
 
 bool Graph::hasNegativeEdges(){
@@ -53,5 +56,15 @@ void Graph::printDistances(){
     for(auto it = nodes.begin(); it != nodes.end(); it++) {
         Node* n = *it;
         cout << n->getData() << ": " << n->getDistance() << endl;
+    }
+}
+
+void Graph::printEdges() {
+    cout << "Edge: Distance" << endl;
+    cout << "--------------" << endl;
+
+    for(auto it = edges.begin(); it != edges.end(); it++) {
+        Edge* e = *it;
+        cout << e->getStart()->getData() << ", " << e->getEnd()->getData() << ": " << e->getWeight() << endl;
     }
 }
