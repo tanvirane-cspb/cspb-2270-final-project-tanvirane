@@ -16,5 +16,5 @@ void Node::setData(string s) {
 }
 
 void Node::setPriority(int p) {
-    priority = p;
+    priority = p; 
 }

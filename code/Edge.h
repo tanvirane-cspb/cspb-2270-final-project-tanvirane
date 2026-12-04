@@ -8,7 +8,7 @@ using namespace std;
 
 class Edge {
 public:
-    Edge(Node* n1, Node* n2);
+    Edge(Node* n1, Node* n2, int w);
     ~Edge();
     int getWeight();
     void setWeight(int w);
