@@ -11,10 +11,14 @@ string Node::getData() {
     return data;
 }
 
+int Node::getDistance() const {
+    return distance;
+}
+
 void Node::setData(string s) {
     data = s;
 }
 
-void Node::setPriority(int p) {
-    priority = p; 
+void Node::setDistance(int d) {
+    distance = d; 
 }

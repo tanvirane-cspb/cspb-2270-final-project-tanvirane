@@ -16,3 +16,12 @@ int Edge::getWeight() {
 void Edge::setWeight(int w) {
     weight = w;
 }
+
+bool Edge::contains(Node* n) {
+    if(a == n || b == n) {
+        return true;
+    }
+    else {
+        return false;
+    }
+}

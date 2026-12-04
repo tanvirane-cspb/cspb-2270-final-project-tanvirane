@@ -20,6 +20,7 @@ public:
     void addNode(Node* n);
     void addEdge(Edge* e);
     bool hasNegativeEdges();
+    vector<Edge*> getAdjacentEdges(Node* src);
 private:
     vector<Node*> nodes;
     vector<Edge*> edges;

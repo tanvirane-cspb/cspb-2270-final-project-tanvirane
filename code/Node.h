@@ -11,11 +11,12 @@ public:
     Node(string s);
     ~Node();
     string getData();
+    int getDistance() const;
     void setData(string s);
-    void setPriority(int p);
+    void setDistance(int p);
 private:
     string data;
-    int priority;
+    int distance;
 };
 
 #endif

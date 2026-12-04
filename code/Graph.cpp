@@ -35,3 +35,14 @@ void Graph::addEdge(Edge* e) {
 bool Graph::hasNegativeEdges(){
     return isNegative;
 }
+
+vector<Edge*> Graph::getAdjacentEdges(Node* src) {
+    vector<Edge*> adj;
+    for (vector<Edge*>::iterator it = edges.begin(); it != edges.end(); it++) {
+        Edge* e = *it;
+        if(e->contains(src)) {
+            adj.push_back(e);
+        }
+    }
+    return adj;
+}

@@ -12,6 +12,7 @@ public:
     ~Edge();
     int getWeight();
     void setWeight(int w);
+    bool contains(Node* n);
 private:
     Node* a;
     Node* b;
