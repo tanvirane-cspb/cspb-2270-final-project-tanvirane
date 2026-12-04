@@ -7,6 +7,8 @@ using namespace std;
 
 Graph::Graph(bool neg) {
     isNegative = neg;
+    nodes.clear();
+    edges.clear();
 }
 
 Graph::~Graph() {

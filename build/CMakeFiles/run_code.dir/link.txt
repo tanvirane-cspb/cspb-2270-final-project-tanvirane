@@ -1,0 +1,1 @@
+/usr/bin/c++ -g CMakeFiles/run_code.dir/main.cpp.o CMakeFiles/run_code.dir/code/Graph.cpp.o CMakeFiles/run_code.dir/code/Edge.cpp.o CMakeFiles/run_code.dir/code/Node.cpp.o -o run_code 

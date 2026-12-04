@@ -63,7 +63,7 @@ CMAKE_BINARY_DIR = /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build
 # Directory level rules for the build root directory
 
 # The main recursive "all" target.
-all: CMakeFiles/cspb-2270-final-project-tanvirane.dir/all
+all: CMakeFiles/run_code.dir/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
@@ -71,34 +71,34 @@ preinstall:
 .PHONY : preinstall
 
 # The main recursive "clean" target.
-clean: CMakeFiles/cspb-2270-final-project-tanvirane.dir/clean
+clean: CMakeFiles/run_code.dir/clean
 .PHONY : clean
 
 #=============================================================================
-# Target rules for target CMakeFiles/cspb-2270-final-project-tanvirane.dir
+# Target rules for target CMakeFiles/run_code.dir
 
 # All Build rule for target.
-CMakeFiles/cspb-2270-final-project-tanvirane.dir/all:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/cspb-2270-final-project-tanvirane.dir/build.make CMakeFiles/cspb-2270-final-project-tanvirane.dir/depend
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/cspb-2270-final-project-tanvirane.dir/build.make CMakeFiles/cspb-2270-final-project-tanvirane.dir/build
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build/CMakeFiles --progress-num=1,2 "Built target cspb-2270-final-project-tanvirane"
-.PHONY : CMakeFiles/cspb-2270-final-project-tanvirane.dir/all
+CMakeFiles/run_code.dir/all:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/depend
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build/CMakeFiles --progress-num=1,2,3,4,5 "Built target run_code"
+.PHONY : CMakeFiles/run_code.dir/all
 
 # Build rule for subdir invocation for target.
-CMakeFiles/cspb-2270-final-project-tanvirane.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build/CMakeFiles 2
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/cspb-2270-final-project-tanvirane.dir/all
+CMakeFiles/run_code.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build/CMakeFiles 5
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/run_code.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build/CMakeFiles 0
-.PHONY : CMakeFiles/cspb-2270-final-project-tanvirane.dir/rule
+.PHONY : CMakeFiles/run_code.dir/rule
 
 # Convenience name for target.
-cspb-2270-final-project-tanvirane: CMakeFiles/cspb-2270-final-project-tanvirane.dir/rule
-.PHONY : cspb-2270-final-project-tanvirane
+run_code: CMakeFiles/run_code.dir/rule
+.PHONY : run_code
 
 # clean rule for target.
-CMakeFiles/cspb-2270-final-project-tanvirane.dir/clean:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/cspb-2270-final-project-tanvirane.dir/build.make CMakeFiles/cspb-2270-final-project-tanvirane.dir/clean
-.PHONY : CMakeFiles/cspb-2270-final-project-tanvirane.dir/clean
+CMakeFiles/run_code.dir/clean:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/clean
+.PHONY : CMakeFiles/run_code.dir/clean
 
 #=============================================================================
 # Special targets to cleanup operation of make.

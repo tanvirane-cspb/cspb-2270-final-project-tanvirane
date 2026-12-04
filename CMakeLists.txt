@@ -6,5 +6,5 @@ set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED True)
 
 
-add_executable(cspb-2270-final-project-tanvirane main.cpp)
+add_executable(run_code main.cpp code/Graph.cpp code/Edge.cpp code/Node.cpp)
 

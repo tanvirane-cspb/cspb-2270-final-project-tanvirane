@@ -117,24 +117,96 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named cspb-2270-final-project-tanvirane
+# Target rules for targets named run_code
 
 # Build rule for target.
-cspb-2270-final-project-tanvirane: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 cspb-2270-final-project-tanvirane
-.PHONY : cspb-2270-final-project-tanvirane
+run_code: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 run_code
+.PHONY : run_code
 
 # fast build rule for target.
-cspb-2270-final-project-tanvirane/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/cspb-2270-final-project-tanvirane.dir/build.make CMakeFiles/cspb-2270-final-project-tanvirane.dir/build
-.PHONY : cspb-2270-final-project-tanvirane/fast
+run_code/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/build
+.PHONY : run_code/fast
+
+code/Edge.o: code/Edge.cpp.o
+.PHONY : code/Edge.o
+
+# target to build an object file
+code/Edge.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Edge.cpp.o
+.PHONY : code/Edge.cpp.o
+
+code/Edge.i: code/Edge.cpp.i
+.PHONY : code/Edge.i
+
+# target to preprocess a source file
+code/Edge.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Edge.cpp.i
+.PHONY : code/Edge.cpp.i
+
+code/Edge.s: code/Edge.cpp.s
+.PHONY : code/Edge.s
+
+# target to generate assembly for a file
+code/Edge.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Edge.cpp.s
+.PHONY : code/Edge.cpp.s
+
+code/Graph.o: code/Graph.cpp.o
+.PHONY : code/Graph.o
+
+# target to build an object file
+code/Graph.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Graph.cpp.o
+.PHONY : code/Graph.cpp.o
+
+code/Graph.i: code/Graph.cpp.i
+.PHONY : code/Graph.i
+
+# target to preprocess a source file
+code/Graph.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Graph.cpp.i
+.PHONY : code/Graph.cpp.i
+
+code/Graph.s: code/Graph.cpp.s
+.PHONY : code/Graph.s
+
+# target to generate assembly for a file
+code/Graph.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Graph.cpp.s
+.PHONY : code/Graph.cpp.s
+
+code/Node.o: code/Node.cpp.o
+.PHONY : code/Node.o
+
+# target to build an object file
+code/Node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Node.cpp.o
+.PHONY : code/Node.cpp.o
+
+code/Node.i: code/Node.cpp.i
+.PHONY : code/Node.i
+
+# target to preprocess a source file
+code/Node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Node.cpp.i
+.PHONY : code/Node.cpp.i
+
+code/Node.s: code/Node.cpp.s
+.PHONY : code/Node.s
+
+# target to generate assembly for a file
+code/Node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/code/Node.cpp.s
+.PHONY : code/Node.cpp.s
 
 main.o: main.cpp.o
 .PHONY : main.o
 
 # target to build an object file
 main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/cspb-2270-final-project-tanvirane.dir/build.make CMakeFiles/cspb-2270-final-project-tanvirane.dir/main.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/main.cpp.o
 .PHONY : main.cpp.o
 
 main.i: main.cpp.i
@@ -142,7 +214,7 @@ main.i: main.cpp.i
 
 # target to preprocess a source file
 main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/cspb-2270-final-project-tanvirane.dir/build.make CMakeFiles/cspb-2270-final-project-tanvirane.dir/main.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/main.cpp.i
 .PHONY : main.cpp.i
 
 main.s: main.cpp.s
@@ -150,7 +222,7 @@ main.s: main.cpp.s
 
 # target to generate assembly for a file
 main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/cspb-2270-final-project-tanvirane.dir/build.make CMakeFiles/cspb-2270-final-project-tanvirane.dir/main.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/run_code.dir/build.make CMakeFiles/run_code.dir/main.cpp.s
 .PHONY : main.cpp.s
 
 # Help Target
@@ -161,7 +233,16 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... cspb-2270-final-project-tanvirane"
+	@echo "... run_code"
+	@echo "... code/Edge.o"
+	@echo "... code/Edge.i"
+	@echo "... code/Edge.s"
+	@echo "... code/Graph.o"
+	@echo "... code/Graph.i"
+	@echo "... code/Graph.s"
+	@echo "... code/Node.o"
+	@echo "... code/Node.i"
+	@echo "... code/Node.s"
 	@echo "... main.o"
 	@echo "... main.i"
 	@echo "... main.s"

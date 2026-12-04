@@ -1,7 +1,22 @@
 [
 {
   "directory": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build",
-  "command": "/usr/bin/c++   -g -std=gnu++17 -o CMakeFiles/cspb-2270-final-project-tanvirane.dir/main.cpp.o -c /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/main.cpp",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -o CMakeFiles/run_code.dir/main.cpp.o -c /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/main.cpp",
   "file": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/main.cpp"
+},
+{
+  "directory": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -o CMakeFiles/run_code.dir/code/Graph.cpp.o -c /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/code/Graph.cpp",
+  "file": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/code/Graph.cpp"
+},
+{
+  "directory": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -o CMakeFiles/run_code.dir/code/Edge.cpp.o -c /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/code/Edge.cpp",
+  "file": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/code/Edge.cpp"
+},
+{
+  "directory": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/build",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -o CMakeFiles/run_code.dir/code/Node.cpp.o -c /home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/code/Node.cpp",
+  "file": "/home/jovyan/cspb2270/cspb-2270-final-project-tanvirane/code/Node.cpp"
 }
 ]
