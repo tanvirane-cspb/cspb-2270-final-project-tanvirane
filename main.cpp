@@ -1,6 +1,7 @@
 #include <iostream>
 #include <queue>
 #include <vector>
+#include <algorithm>
 #include <functional>
 #include "./code/Graph.h"
 
@@ -40,20 +41,8 @@ void dijkstra(Graph* g, Node* src) {
     //initialize vector of priority min heaps
     priority_queue<Node*, vector<Node*>, greater<Node*>> pq;
 
-    //initialize vector of distances per node in nodes
-    vector<Node*> dist;
-
-    for(auto it = g->getNodes().begin(); it != g->getNodes().end(); it++) {
-        Node* n = *it;
-        if(n == src) {
-            n->setDistance(0);
-            pq.push(n); //push start node to initialize queue
-        }
-        else {
-            n->setDistance(1e9); //basically infinity
-        }
-        dist.push_back(n);
-    }
+    src->setDistance(0);
+    pq.push(src);
 
     while(!pq.empty()) {
         //grab the top of the pq
@@ -63,21 +52,33 @@ void dijkstra(Graph* g, Node* src) {
         //mark v as visited
         visited.push_back(v);
 
-        //if()
+        for(auto e : g->getAdjacentEdges(v)) {
+            Node* other;
+            if(e->getStart() == v) {
+                other = e->getEnd();
+            }
+            else {
+                other = e->getStart();
+            }
+
+            //if the other node has not already been visited
+            if(find(visited.begin(), visited.end(), other) == visited.end()) {
+                if(e->getWeight() + v->getDistance() < other->getDistance()) {
+                    other->setDistance(e->getWeight() + v->getDistance());
+                }
+                pq.push(other);
+            }
+        }
+        v = pq.top();
     }
-
-
-
-    
-
-
 }
 
 int main(int, char**){
     cout << "Hello, from cspb-2270-final-project-tanvirane!\n";
     Graph* g1 = createG1();
+    Node* src = g1->getNodes().at(0);
 
-    cout << g1->getNodes().size() << endl;
-    cout << g1->getEdges().size() << endl;
-    cout << g1->hasNegativeEdges() << endl;
+    dijkstra(g1, src);
+
+    g1->printDistances();
 }

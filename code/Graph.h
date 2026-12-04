@@ -21,6 +21,7 @@ public:
     void addEdge(Edge* e);
     bool hasNegativeEdges();
     vector<Edge*> getAdjacentEdges(Node* src);
+    void printDistances();
 private:
     vector<Node*> nodes;
     vector<Edge*> edges;

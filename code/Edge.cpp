@@ -25,3 +25,11 @@ bool Edge::contains(Node* n) {
         return false;
     }
 }
+
+Node* Edge::getStart(){
+    return a;
+}
+
+Node* Edge::getEnd(){
+    return b;
+}

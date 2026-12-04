@@ -46,3 +46,12 @@ vector<Edge*> Graph::getAdjacentEdges(Node* src) {
     }
     return adj;
 }
+
+void Graph::printDistances(){
+    cout << "Node Name: Distance" << endl;
+    cout << "-------------------" << endl;
+    for(auto it = nodes.begin(); it != nodes.end(); it++) {
+        Node* n = *it;
+        cout << n->getData() << ": " << n->getDistance() << endl;
+    }
+}

@@ -2,6 +2,7 @@
 
 Node::Node(string s) {
     data = s;
+    distance = 1e9; //basically infinity
 }
 
 Node::~Node() {

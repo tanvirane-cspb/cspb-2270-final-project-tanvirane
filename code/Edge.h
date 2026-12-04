@@ -13,6 +13,8 @@ public:
     int getWeight();
     void setWeight(int w);
     bool contains(Node* n);
+    Node* getStart();
+    Node* getEnd();
 private:
     Node* a;
     Node* b;
